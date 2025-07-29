@@ -171,6 +171,10 @@ So the above command rm -r directory_name deleted the directory (alladi)
 14. Redirect the output of calendar 2025 to "mynewlist" keeping all previous contain of the file
 "mynewlist"
 
+cmd: cal 2025 >> file name
+
+here: cal 2025 >> sindhu/alladi/mylist
+
 <img width="530" height="24" alt="image" src="https://github.com/user-attachments/assets/f91ac447-a3bb-410e-b8fc-a02b1caaed30" />
 
 <img width="625" height="721" alt="image" src="https://github.com/user-attachments/assets/da2e24ac-0f9e-43f5-a7d4-381b1220503b" />
@@ -178,7 +182,7 @@ So the above command rm -r directory_name deleted the directory (alladi)
 
 By seeing the above images we can see that the above command, redirected the cal 2025 to the file mynewlist by keeping all the previous content of the file.
 
-15. Rename <your location> directory to <your first name>
+15. Rename "your location" directory to "your first name"
 
 To rename the directories cmd: mv /home/user/directory_name_old /home/user/directory_name_new
 
@@ -196,9 +200,32 @@ cmd: mv /home/ec2-user/sindhu/alladi/ /home/ec2-user/
 
 Now in the image we can see "alladi" directory is moved from "sindhu" directory to ec2-user directory. In the list of "sindhu" directory "alladi" directory is not present. Hence we have successfully moved the directory.
 
-17. Create a file <my commands> inside <last name> directory and type all the commands that you
+17. Create a file "my commands" inside "last name" directory and type all the commands that you
 had learned till date.
+cmd: cat >> mycommands
+
+<img width="707" height="630" alt="image" src="https://github.com/user-attachments/assets/d2bd0c0a-eba3-453f-aa9b-ed1377e16d5a" />
 
 18. Append current date to the above file
-19. Create a 0byte sized file inside <last name directory
+cmd: date >> mycommands
+
+<img width="1336" height="167" alt="image" src="https://github.com/user-attachments/assets/58ec60ca-b0ef-4557-9936-7a5179602e1e" />
+
+
+19. Create a 0byte sized file inside "last name" directory
+
+cmd: touch filename
+
+<img width="480" height="143" alt="image" src="https://github.com/user-attachments/assets/2f7c6492-ca32-442b-a749-5b0ea7c5c42d" />
+<img width="538" height="232" alt="image" src="https://github.com/user-attachments/assets/651774d2-6d6a-4906-8141-c5e71ae0534f" />
+
+
+In above image we can see zerobyte file is created.
+
+
 20. Move last name directory into your first name directory inside ec2-user
+cmd: mv directory1/ directory2
+
+<img width="414" height="65" alt="image" src="https://github.com/user-attachments/assets/94a76d80-b508-4609-a66b-57f10822d6d8" />
+
+
