@@ -1,25 +1,34 @@
 Day2:24/7/25
 # 1. Data Center
 **1 Data Centers**: A data center is a facility that houses computing infrastructure—like servers, networking equipment, storage systems, and cooling systems—to support digital services, applications, and data storage. 
+
 **2 Types of Data Centers**:
-**3 On-premises**: Owned and operated by a single organization for its exclusive use. 
+
+**3 On-premises**: Owned and operated by a single organization for its exclusive use.
+ 
 **4 Cloud**: Owned and operated by cloud service providers, offering computing and storage resources to multiple customers. 
-**5 Colocation**: A facility where businesses rent space and infrastructure from a third-party provider. 
+
+**5 Colocation**: A facility where businesses rent space and infrastructure from a third-party provider.
+ 
 **6 Importance**: Data centers are critical for modern business operations, supporting everything from online banking and e-commerce to social media and cloud computing. 
-##1.1 Key Components
-**Servers**: Physical machines that run applications and store data.
 
-**Networking Equipment**: Switches, routers, firewalls for connectivity and security.
+#1.1 Data center Key Components
 
-**Storage Systems**: SSDs, HDDs, and storage arrays for large-scale data management.
+**1.Servers**: Physical machines that run applications and store data.
 
-**Power Supply**: Redundant power (UPS systems, backup generators) for reliability.
+**2.Networking Equipment**: Switches, routers, firewalls for connectivity and security.
 
-**Cooling Systems**: HVAC, liquid cooling, and airflow management to control temperature.
+**3.Storage Systems**: SSDs, HDDs, and storage arrays for large-scale data management.
 
-**Security**: Physical (guards, cameras) and digital (firewalls, access controls).
+**4.Power Supply**: Redundant power (UPS systems, backup generators) for reliability.
 
-When a server in a data center fails then downtime is handled by replicating the same setup like with in the same building, different geographical area within same country, different countries.
+**5.Cooling Systems**: HVAC, liquid cooling, and airflow management to control temperature.
+
+**6.Security**: Physical (guards, cameras) and digital (firewalls, access controls).
+
+**Downtime**:
+When a server in a data center fails then it is called as downtime.
+It is handled by replicating the same setup like with in the same building, different geographical area within same country, different countries.
 
 
 1.Fault Domain: If a server is failed then it is switched to another server within the same data center with similar setup. 
@@ -29,7 +38,7 @@ When a server in a data center fails then downtime is handled by replicating the
 
 3.Regional Domain: If a country is has outage and none of the data centers work due to crisis or war like situations, then it is switched to a server within a data center with similar setup in other countries.
 
-#2.1 Linux Commands: Lets learn about some of the Linux commands.
+#2.1 **Linux Commands**: Lets learn about some of the Linux commands.
 
 1. Login with the user name i.e e2c-user and hit enter.
 <img width="781" height="547" alt="image" src="https://github.com/user-attachments/assets/48557396-ace6-4395-8ebe-9f4f32dc7529" />
