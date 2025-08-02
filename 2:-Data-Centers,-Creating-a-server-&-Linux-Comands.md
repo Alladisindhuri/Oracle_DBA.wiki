@@ -1,6 +1,6 @@
 Day2:24/7/25
-# Data Center
-**Data Centers**: A data center is a facility that houses computing infrastructure—like servers, networking equipment, storage systems, and cooling systems—to support digital services, applications, and data storage. 
+# 1. Data Center
+**1.1 Data Centers**: A data center is a facility that houses computing infrastructure—like servers, networking equipment, storage systems, and cooling systems—to support digital services, applications, and data storage. 
 **Types of Data Centers**:
 **On-premises**: Owned and operated by a single organization for its exclusive use. 
 **Cloud**: Owned and operated by cloud service providers, offering computing and storage resources to multiple customers. 
@@ -90,6 +90,8 @@ When a server in a data center fails then downtime is handled by replicating the
 * In Linux, mount point is similar to the drivers in the windows operating system. /home/e2c. The first /(slash) is called root mount point.
 
 * To go to one step backward in /home/e2c
+
+
 
 
 
