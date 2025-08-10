@@ -40,6 +40,11 @@ cmd: select first_name, deptarment_id from employees where department_id = 90;
 
 • Display employees whose job_id is 'MAN'.
 
+cmd: Select first_name, last_name, salary, Department_id, job_id from employees where job_id like '___MAN';
+
+<img width="1653" height="536" alt="image" src="https://github.com/user-attachments/assets/3dc7129b-1792-4ef3-88f1-6f545d53e402" />
+
+
 • List employees without department .
 
 cmd: select first_name, department_id from employees where department_id is Null;
@@ -86,9 +91,42 @@ Salary = Salary +HRA-PF.
 
 • Find employees whose names contain the letter 'e'.
 
+cmd: select first_name, Last_name, salary, Department_id, Job_id from employees where lower(first_name) like '%e%' or lower(last_name) like '%e%';
+
+<img width="1913" height="1018" alt="image" src="https://github.com/user-attachments/assets/ff33c05d-a2a4-478f-90bb-3481b1a47d77" />
+<img width="1511" height="1006" alt="image" src="https://github.com/user-attachments/assets/7bf98a54-33c6-4bef-88a4-b55f1ce5e741" />
+
+
 • Display employees having First Name start with ‘P’ and working in department 80.
 
+cmd:  select first_name, last_name, salary,department_id from employees where first_name like 'P%' and department_id = 80;
+
+<img width="1709" height="436" alt="image" src="https://github.com/user-attachments/assets/597b1d30-0122-48ee-a5f0-78b198774667" />
+
 • Show the full name (first + last name) of each employee.
+
+cmd: select first_name, last_name, first_name || ' ' || last_name "Full Name" from employees;
+
+<img width="1465" height="1016" alt="image" src="https://github.com/user-attachments/assets/9012bc6e-ffe6-49e4-b308-87d12364330a" />
+<img width="1261" height="1009" alt="image" src="https://github.com/user-attachments/assets/19b94fea-8abc-4526-a9e4-f179c6c7e500" />
+
 • List employees where the salary is between 3000 and 6000.
+
+cmd:  select first_name, last_name, salary from employees where salary > 3000 and salary < 6000;
+
+<img width="1502" height="807" alt="image" src="https://github.com/user-attachments/assets/140e448c-6dc4-43b5-abd5-040dfd2e10c3" />
+
 • Show the employee’s first name who receive a commission.
+
+cmd:  select first_name, commission_pct from employees where commission_pct is not NULL 
+
+<img width="1362" height="1012" alt="image" src="https://github.com/user-attachments/assets/598f454f-a435-4c88-91a5-0c2530707bef" />
+<img width="947" height="1022" alt="image" src="https://github.com/user-attachments/assets/e7a64b53-ef0f-4b84-9209-f3863b378440" />
+
+
 • List employees who don’t receive a commission.
+
+cmd:  select first_name, commission_pct from employees where commission_pct is NULL;
+
+<img width="1500" height="1015" alt="image" src="https://github.com/user-attachments/assets/3773b391-378c-4088-b32e-34d245303ad8" />
+<img width="1017" height="1017" alt="image" src="https://github.com/user-attachments/assets/0ffd9c3a-ca66-4f63-bfb7-3b9a1add3761" />
