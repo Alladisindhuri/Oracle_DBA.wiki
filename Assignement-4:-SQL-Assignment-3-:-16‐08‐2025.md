@@ -101,9 +101,13 @@ cmd: select d.deaprtment_id, d.department_name
 20. Find employees who earn more than the average salary.
 21. Show employee(s) with the second highest salary.
 22. List employees in the same department as ‘Neena Kochhar’.
+
 23. Get employees with the same job as employee_id = 101.
 
-cmd: 
+cmd:
+
+<img width="1416" height="189" alt="image" src="https://github.com/user-attachments/assets/b7e8d2a1-6af1-4dbd-aa07-1840961ddccf" />
+ 
 
 24. Show employees whose salary is above average in their department
 
