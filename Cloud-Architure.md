@@ -1,4 +1,7 @@
-##Introduction
+
+##Day 2:
+Introduction
+
 PAAS: Platform as a service is we need to use the product as it is.
 IAAS: Infrastructure as a Service, we can onboard to cloud & we can customize the cloud as per existing need. we use infrastructure as a code, automate services, Gen AI is become important. Learn Multicloud. Master in Oracle and also learn Azure.
 
