@@ -1,5 +1,5 @@
 
-##Day 2:
+1.1 Day 2:
 Introduction
 
 PAAS: Platform as a service is we need to use the product as it is.
