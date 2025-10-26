@@ -24,8 +24,9 @@ Developer:
 Architect: L1-cloud Admin,L2- Cloud Network admin, L3- Network architect,L4- automation SRE(site reliability engineer -terraform, devops(basics)), L5-IM(identity and access management engineer role).
 
 ## 04th OCT 2025:
-1.1 Tenanacy: In Tenancy we create comparments.
+1.1 Tenanacy: In Tenancy we get blank space called root. Under root we create comparments. Like
 1. Servers 2. Databases 3. Network
+ We can have child compartments and parent compartments. According to Oracle we can create maximum of 6 to 7 child compartments under a parent. But in real we restrict to 3 to 4 child compartments.
 
 <img width="418" height="516" alt="image" src="https://github.com/user-attachments/assets/97bda321-9c6d-4a3b-8d88-14f10030b1a3" />
 
@@ -36,6 +37,64 @@ Architect: L1-cloud Admin,L2- Cloud Network admin, L3- Network architect,L4- aut
 3. Network, we need network to communicate between server and Database. Two types of networks
 i) **Public Network:**  Anything that Connects to internet is a public network.
 ii)**Private Network:** Inside a tenancy if we need to communicate between one compartment and other compartment.(server communicates with database). With private network within tenanacy i can communicate with all the resourses. I cannot communicate outside tenancy.
+## 1.1 Creating a compartment:
+Steps:
+1. Login to Oracle Cloud
+
+<img width="1901" height="990" alt="image" src="https://github.com/user-attachments/assets/5b6eed68-ac3d-4f64-8a20-55b31275b9d2" />
+
+2. click on Navigation menu or burger menu.
+
+<img width="1919" height="922" alt="image" src="https://github.com/user-attachments/assets/77ddf61a-afed-4a3e-b4f8-b2829b43e2d4" />
+
+3. Click on Identity and Security.
+
+<img width="1915" height="918" alt="image" src="https://github.com/user-attachments/assets/98397039-623f-4568-9b19-49e503708db3" />
+
+4. click on compartments. Compartments menu will be opened.
+
+<img width="1916" height="965" alt="image" src="https://github.com/user-attachments/assets/284e882e-37a1-43c8-9856-41ea516a0cca" />
+
+5. Now Click on Create compartment. Create compartment page will be opened. Now Provide name and description & click on create compartment.
+
+<img width="1919" height="992" alt="image" src="https://github.com/user-attachments/assets/4573e91e-b993-4292-8675-176453665b91" />
+
+<img width="1911" height="1013" alt="image" src="https://github.com/user-attachments/assets/a84b1705-2c26-4aa2-8ada-9f2064627705" />
+
+6. Now refresh the page we can see the newly created compartment in the list of compartments.
+
+<img width="1918" height="1015" alt="image" src="https://github.com/user-attachments/assets/e96c51e4-577d-4d55-a0d0-38802b15a795" />
+
+7. Click on the Compartment Name to open.
+
+<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/85bc0c83-a298-48e7-b434-092dfca8d9cc" />
+
+8. We can see the details/Information related to compartments.
+
+<img width="1913" height="1009" alt="image" src="https://github.com/user-attachments/assets/c2a5c0a8-6989-4bfb-a95a-2915c941dbf1" />
+
+
+9. To create a child compartment. Click on create compartment. (By this we can create the child compartment in the current compartment.)
+
+<img width="1915" height="1016" alt="image" src="https://github.com/user-attachments/assets/7cd377be-3b57-423d-a954-637874bc80d8" />
+
+10. Again the create compartment page will open. Provide the Name and description for the child compartment.(By default it will show current compartment as parent. we can also change this from the dropdown). Click on create compartment.
+
+<img width="1905" height="1017" alt="image" src="https://github.com/user-attachments/assets/ee97ae61-134c-4016-b25c-b799cf03b50a" />
+<img width="1898" height="972" alt="image" src="https://github.com/user-attachments/assets/0ce49cd5-9e38-4dee-b4c0-c1beb52bfeae" />
+
+11.**Virtual Machine(VM):**
+
+A VM is a "computer made of software" that runs on a physical computer. 
+It has its own virtualized resources, such as CPU, memory, storage, and networking, just like a physical machine. 
+A VM is completely isolated from the host machine and other VMs running on it. 
+It is created and managed by specialized software called a [hypervisor](https://www.google.com/search?sca_esv=93059d63d912020b&rlz=1C1VDKB_enIN932IN932&sxsrf=AE3TifNHZa7gQvoH3qy2PYfzuV1b7I11lA%3A1761500333243&q=hypervisor&sa=X&ved=2ahUKEwio3omNtMKQAxVS9jgGHe51CBsQxccNegUIowIQAQ&mstk=AUtExfBLCkJjrdES8mv3QDk3cuFGEp8ROYrD_BBTjf7Ldw1xxTGBvTQVctffxtoVP4awwKnb-DDS3bC_CAfB2jeAn4HUOZmem2pWytGqM5SgfJba1SyMRlqbHmOODVTDwQ75NuniR5aTANOeClpNeO3ilXNNwyiVRi5FEfqiC38a_Hkg-5I&csui=3). 
+How it works
+A hypervisor is installed on the physical computer (the host). 
+The hypervisor allocates a portion of the host's physical resources to the VM. 
+You can then install an operating system (like Windows, Linux, etc.) and applications within this virtual environment. 
+The VM operates independently, and any actions within it do not affect the host machine's primary operating system. 
+This video explains how to set up a virtual machine:
 
 
 ## 14th OCT 2025:
