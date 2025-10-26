@@ -27,7 +27,16 @@ Architect: L1-cloud Admin,L2- Cloud Network admin, L3- Network architect,L4- aut
 1.1 Tenanacy: In Tenancy we create comparments.
 1. Servers 2. Databases 3. Network
 
-1.2 Server:
+<img width="418" height="516" alt="image" src="https://github.com/user-attachments/assets/97bda321-9c6d-4a3b-8d88-14f10030b1a3" />
+
+
+1.2 Server: A server is a computer program or device that provides a service to another computer program and its user, also known as the client. In a data center, the physical computer that a server program runs on is also frequently referred to as a server. That machine might be a dedicated server or it might be used for other purposes.
+1. Servers are high configured computers.
+2. Good Power supply
+3. Network, we need network to communicate between server and Database. Two types of networks
+i) **Public Network:**  Anything that Connects to internet is a public network.
+ii)**Private Network:** Inside a tenancy if we need to communicate between one compartment and other compartment.(server communicates with database). With private network within tenanacy i can communicate with all the resourses. I cannot communicate outside tenancy.
+
 
 ## 14th OCT 2025:
 1) Key points:
