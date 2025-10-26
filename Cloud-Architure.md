@@ -104,7 +104,45 @@ This video explains how to set up a virtual machine:
 * Inside the compartment we need network to communicate with the resources in compartment.
 * There are two types of Networks> 1. private network: within tenancy 2. Public network: To send data packets outside tenancy i.e to access internet
 * There needs to be connectivity with private and public networks. Private Network is connected to public and send data outside tenancy.
-* Every application needs a Landing Zone. We need to create Landing Zone.
+* Every application needs a Landing Zone. We need to create Landing Zone. Under landing zone compartment creation, network creation.
 
-## 1.1 Creating a compartment:
-@ 00:18:00
+Landing Zone:
+A landing zone is a pre-configured, secure, and well-architected cloud environment that provides a foundation for an organization to deploy workloads and applications. It includes a set of core services, such as account structure, networking, identity and access management, security, and governance, to ensure consistency and compliance from the start.
+
+Before we have created a Network compartment. In that compartment, I want to create a virtual Network.
+
+Steps to create Virtual Network:
+
+1. Click on navigation menu. Click on Networking. Networking menu is opened.
+
+<img width="1919" height="1005" alt="image" src="https://github.com/user-attachments/assets/7d61eb33-83f1-47d9-81d5-0953705d758b" />
+
+2. Click on Virtual Cloud Networks
+
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/1e5ef322-d533-4aee-90ef-349f84936037" />
+
+<img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/2ad401e5-d464-4b7c-b708-226cd1c51113" />
+
+3. Now create VCN through wizards. Click on Actions. Then click on Start VCN Wizard.
+
+<img width="1918" height="1076" alt="image" src="https://github.com/user-attachments/assets/39e65d61-e278-4762-8203-ab58b3a00487" />
+
+4. Now two wizards are displayed. 
+1. Create VCN with internet connectivity
+2. Add Internet connectivity and site - site VPN to a VCN
+
+Select "Create VCN with internet connectivity" and click on "Start VCN Wizard".
+
+<img width="1872" height="972" alt="image" src="https://github.com/user-attachments/assets/3fa0c76b-90a2-40d7-bf8c-5dfe71653483" />
+
+<img width="1901" height="986" alt="image" src="https://github.com/user-attachments/assets/601c1182-cee1-4790-9d94-74b087cb7133" />
+
+<img width="1905" height="981" alt="image" src="https://github.com/user-attachments/assets/f170c7f8-1d8a-41f8-90e8-73440058e63a" />
+
+<img width="1916" height="1019" alt="image" src="https://github.com/user-attachments/assets/374c144c-cd16-44dc-9897-44e88d994d8f" />
+
+<img width="1901" height="973" alt="image" src="https://github.com/user-attachments/assets/ea3e4ee3-6f8b-432a-b361-515368d3c089" />
+
+<img width="1895" height="979" alt="image" src="https://github.com/user-attachments/assets/bb1f11b9-e6c8-4eda-843a-aed13b3b7b9f" />
+
+
