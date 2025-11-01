@@ -145,4 +145,88 @@ Select "Create VCN with internet connectivity" and click on "Start VCN Wizard".
 
 <img width="1895" height="979" alt="image" src="https://github.com/user-attachments/assets/bb1f11b9-e6c8-4eda-843a-aed13b3b7b9f" />
 
+To know public Ip: go to what is my IP:
+To know private Ip address: Go to cmd prompt: ipconfig
+Three series for private:
+1)10.0.0.0
+2)172.16.0.0
+3)192.168.0.0
+Remaining all other series can be used for public networks.
+Tool box to Calculate subnet: search google for [mtoolbox subnetcalculator](https://mxtoolbox.com/subnetcalculator.aspx)
+
+<img width="931" height="842" alt="image" src="https://github.com/user-attachments/assets/4d3f967f-6651-49a3-bb9c-46d2ae82535a" />
+
+<img width="925" height="936" alt="image" src="https://github.com/user-attachments/assets/20a5b83e-8431-4d84-a954-9455d7d67837" />
+
+<img width="924" height="710" alt="image" src="https://github.com/user-attachments/assets/18c8b8b5-320f-4f83-bc19-fdceb475d4eb" />
+
+Based on the selection of sider the range of the network is decided.
+
+In Cloud: give the Ip address with subnet in Configure VCN field.
+
+<img width="1905" height="1010" alt="image" src="https://github.com/user-attachments/assets/c3c2a892-22b6-4cbb-9bf7-9338f375b5b4" />
+
+<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/3f5e2a66-4c97-41fa-9157-cc30999661ef" />
+
+<img width="1911" height="1017" alt="image" src="https://github.com/user-attachments/assets/d8aa2809-c46f-4dec-823b-ff2fc64226f3" />
+
+Now click on "Next"
+
+Check the info before creating
+
+<img width="1894" height="1004" alt="image" src="https://github.com/user-attachments/assets/8904202a-47d2-45ff-998d-3157321e8ff5" />
+<img width="1919" height="1016" alt="image" src="https://github.com/user-attachments/assets/362223f5-89d5-4426-a5c9-639bcde8e643" />
+<img width="1901" height="971" alt="image" src="https://github.com/user-attachments/assets/d12cc035-cafa-4475-a676-145942a5215d" />
+<img width="1919" height="1017" alt="image" src="https://github.com/user-attachments/assets/0145c1af-d9e8-4385-b250-52c6310575d6" />
+<img width="1904" height="1004" alt="image" src="https://github.com/user-attachments/assets/69ee4223-780c-43dd-98d9-29d8a0042128" />
+<img width="1912" height="1017" alt="image" src="https://github.com/user-attachments/assets/3b83076e-75f0-42e6-995a-bc5c0780e534" />
+
+Now click on create. It will create resources.
+<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/32904206-6c58-4249-9921-ea552d9f00ba" />
+
+click on View VCN.
+
+<img width="1900" height="1015" alt="image" src="https://github.com/user-attachments/assets/ab68ce8d-15d3-4430-80a1-116b1c41ef5a" />
+OCID:ocid1.vcn.oc1.iad.amaaaaaanzgirfaa5zz4qhtpcnzikemsxndngtgqft7ycdxppinbalz2grqq
+
+## Creating an instance:
+
+Note: please delete instance ASAP because it is chargeable.
+
+* To create an instance go to compute.(It means Creating a computer in OCI)
+* Go to Navigational menu and click on compute. Now click on instance.
+
+<img width="1916" height="979" alt="image" src="https://github.com/user-attachments/assets/36ecd9e6-5d0c-4332-8e1f-8c0f6457d15c" />
+<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/adfc4bff-a650-46bd-a7db-9fbfe07d08b1" />
+<img width="1905" height="1021" alt="image" src="https://github.com/user-attachments/assets/215c4c80-3526-43b6-845a-99873bb1d144" />
+
+* Now click on Create instance.
+
+<img width="1893" height="1027" alt="image" src="https://github.com/user-attachments/assets/7093ddb5-c3c6-4c20-b330-42f81bc49dad" />
+
+* Now select the compartment. Create this in "compute" compartment which we have created earlier.
+
+<img width="1919" height="986" alt="image" src="https://github.com/user-attachments/assets/c89ae3cd-b26d-4b0b-8301-11ccb68f5a4f" />
+
+* To select the OS, click on change image. Oracle is free other are chargable.
+
+<img width="1902" height="1037" alt="image" src="https://github.com/user-attachments/assets/75569ed6-5cdd-441e-8033-0a392d0b799c" />
+
+<img width="1919" height="1008" alt="image" src="https://github.com/user-attachments/assets/8001a52e-4067-4df3-b47a-38bc185ab5e7" />
+
+Change Shape: To select processor,ram,storage
+
+<img width="1879" height="1009" alt="image" src="https://github.com/user-attachments/assets/494dac71-5823-40e2-af07-63d3a02abea6" />
+
+<img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/25546ca1-c611-4227-ae6b-376d15c61bb4" />
+
+* Click on select shape.
+* Click on Next to move to security. Leave the default settings. Click again on Next.
+* Now it will be moved to Networking.
+<img width="1912" height="1031" alt="image" src="https://github.com/user-attachments/assets/73fa3e44-9d46-4cc1-9db1-18c5d6910983" />
+
+
+
+
+
 
